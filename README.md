@@ -36,7 +36,7 @@ Android camera application with real-time object detection using Hailo AI accele
          ▼
 ┌─────────────────┐
 │ Hailo Inference │ (HailoRT)
-│   VStreams API  │
+│    Sync API     │
 └────────┬────────┘
          │
          ▼

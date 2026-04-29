@@ -1,0 +1,43 @@
+diff --git a/arch/arm64/configs/android_rpi5_defconfig b/arch/arm64/configs/android_rpi5_defconfig
+index 1633fe7a49bf..72186eca347e 100644
+--- a/arch/arm64/configs/android_rpi5_defconfig
++++ b/arch/arm64/configs/android_rpi5_defconfig
+@@ -1761,7 +1761,7 @@ CONFIG_PREVENT_FIRMWARE_BUILD=y
+ # Firmware loader
+ #
+ CONFIG_FW_LOADER=y
+-CONFIG_EXTRA_FIRMWARE="regulatory.db regulatory.db.p7s brcm/BCM4345C0.hcd brcm/brcmfmac43455-sdio.bin brcm/brcmfmac43455-sdio.clm_blob brcm/brcmfmac43455-sdio.txt"
++CONFIG_EXTRA_FIRMWARE="regulatory.db regulatory.db.p7s brcm/BCM4345C0.hcd brcm/brcmfmac43455-sdio.bin brcm/brcmfmac43455-sdio.clm_blob brcm/brcmfmac43455-sdio.txt hailo/hailo8_fw.bin"
+ CONFIG_EXTRA_FIRMWARE_DIR="../vendor/brcm/rpi5/proprietary/vendor/firmware"
+ # CONFIG_FW_LOADER_USER_HELPER is not set
+ # CONFIG_FW_LOADER_COMPRESS is not set
+@@ -6829,6 +6829,7 @@ CONFIG_PM_OPP=y
+ # CONFIG_PECI is not set
+ # CONFIG_HTE is not set
+ # CONFIG_CDX_BUS is not set
++CONFIG_HAILO_PCI=y
+ # end of Device Drivers
+ 
+ #
+diff --git a/drivers/Kconfig b/drivers/Kconfig
+index 7bdad836fc62..47ee5e612c67 100644
+--- a/drivers/Kconfig
++++ b/drivers/Kconfig
+@@ -245,4 +245,6 @@ source "drivers/cdx/Kconfig"
+ 
+ source "drivers/dpll/Kconfig"
+ 
++source "drivers/hailo_pci/linux/pcie/Kconfig"
++
+ endmenu
+diff --git a/drivers/Makefile b/drivers/Makefile
+index 45d1c3e630f7..44dda8d4f563 100644
+--- a/drivers/Makefile
++++ b/drivers/Makefile
+@@ -193,5 +193,6 @@ obj-$(CONFIG_HTE)		+= hte/
+ obj-$(CONFIG_DRM_ACCEL)		+= accel/
+ obj-$(CONFIG_CDX_BUS)		+= cdx/
+ obj-$(CONFIG_DPLL)		+= dpll/
++obj-$(CONFIG_HAILO_PCI)		+= hailo_pci/linux/pcie/
+ 
+ obj-$(CONFIG_S390)		+= s390/

@@ -2,6 +2,8 @@
 
 Android camera application with real-time object detection using Hailo AI accelerator on Raspberry Pi 5.
 
+<img src="images/demo.gif" width="70%" />
+
 ## Features
 
 - 🎥 Real-time object detection using Hailo-8 AI accelerator
@@ -52,7 +54,7 @@ Android camera application with real-time object detection using Hailo AI accele
 ## Requirements
 
 ### Hardware
-- Raspberry Pi 5
+- Raspberry Pi 5 running Android (e.g, AOSP or LineageOS from [KonstaKANG](https://konstakang.com/devices/rpi5/))
 - Hailo-8 AI Accelerator (M.2)
 - Raspberry Pi Camera Module 3
 
@@ -64,6 +66,10 @@ Android camera application with real-time object detection using Hailo AI accele
 
 
 ## Prerequisites
+
+### Raspberry Pi 5 Setup
+
+Follow [this guide](docs/hailo_raspberrypi5_android_setup.md) to set up Android with Hailo-8 support on your Raspberry Pi 5.
 
 ### Required Native Libraries
 
@@ -252,16 +258,3 @@ Build → Refresh Linked C++ Projects
 Build → Clean Project
 Build → Rebuild Project
 ```
-
-## License
-
-[Your chosen license]
-
-## Credits
-
-- HailoRT SDK: [Hailo Technologies](https://hailo.ai/)
-- OpenCV: [OpenCV.org](https://opencv.org/)
-- CameraX: [Android Jetpack](https://developer.android.com/training/camerax)
-
-
-

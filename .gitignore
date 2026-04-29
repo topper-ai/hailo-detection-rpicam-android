@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+.idea
+local.properties
+
+# Hailo model files (downloaded at build time via Gradle or download_model.sh)
+*.hef
+
+*.so
+
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
